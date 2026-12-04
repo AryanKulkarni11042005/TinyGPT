@@ -1,0 +1,15 @@
+# MiniGPT dependencies
+#
+# PyTorch with CUDA is installed separately, BEFORE this file, from PyTorch's own index:
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+# Then:
+#   uv pip install -r requirements.txt
+
+numpy
+transformers      # AutoTokenizer (loads our trained BPE tokenizer)
+tokenizers        # fast Rust tokenizer backend
+datasets          # TinyStories download (01_prepare only)
+matplotlib        # README charts
+jupyter
+ipykernel

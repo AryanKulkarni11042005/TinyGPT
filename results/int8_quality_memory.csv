@@ -1,0 +1,3 @@
+model,weight_MB,file_MB,val_loss,perplexity,top1_agreement
+fp32,49.25,49.32,1.6218,5.062,1.0
+int8,17.48,17.59,1.622,5.063,0.9938

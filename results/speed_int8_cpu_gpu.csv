@@ -1,0 +1,6 @@
+model,device,kv_cache,tok_s
+fp32 weights (bf16),cuda,True,77.13040298094401
+int8 weights,cuda,True,36.377004945376584
+fp32 weights,cpu,False,41.96157080359122
+fp32 weights,cpu,True,129.63141264992475
+int8 weights,cpu,True,53.43400663395398
